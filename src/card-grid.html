@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Card Grid 响应式网格卡片布局 Demo</title>
+  <link rel="stylesheet" href="card-grid.css" />
+</head>
+<body>
+  <h1>Card Grid 响应式布局示例</h1>
+
+  <!-- .card-grid 网格容器 -->
+  <div class="card-grid">
+
+    <!-- 卡片 1 -->
+    <div class="card">
+      <img
+        class="card__image"
+        src="https://picsum.photos/seed/a1/600/360"
+        alt="示例封面图"
+      />
+      <div class="card__body">
+        <h3 class="card__title">响应式网格布局</h3>
+        <p class="card__desc">
+          使用 CSS Grid 的 <code>repeat(auto-fill, minmax(280px, 1fr))</code>
+          实现列数随容器宽度自动增减，无需媒体查询。
+        </p>
+        <button class="card__btn">了解更多</button>
+      </div>
+    </div>
+
+    <!-- 卡片 2 -->
+    <div class="card">
+      <img
+        class="card__image"
+        src="https://picsum.photos/seed/b2/600/360"
+        alt="示例封面图"
+      />
+      <div class="card__body">
+        <h3 class="card__title">minmax() 函数</h3>
+        <p class="card__desc">
+          <code>minmax(280px, 1fr)</code> 表示每列最小 280px、最大等分剩余空间，
+          保证卡片不会被压缩到过窄。
+        </p>
+        <button class="card__btn">查看详情</button>
+      </div>
+    </div>
+
+    <!-- 卡片 3 -->
+    <div class="card">
+      <div class="card__body">
+        <h3 class="card__title">auto-fill 关键字</h3>
+        <p class="card__desc">
+          <code>auto-fill</code> 让浏览器尽可能多地放入列，
+          即使某些列是空的也会保留位置，从而维持对齐。
+        </p>
+        <button class="card__btn">开始使用</button>
+      </div>
+    </div>
+
+    <!-- 卡片 4 -->
+    <div class="card">
+      <div class="card__body">
+        <h3 class="card__title">auto-fit vs auto-fill</h3>
+        <p class="card__desc">
+          <code>auto-fit</code> 会将空列折叠为 0 宽度，使现有卡片拉伸填满整行；
+          而 <code>auto-fill</code> 保留空列位置。
+        </p>
+        <button class="card__btn">对比一下</button>
+      </div>
+    </div>
+
+    <!-- 卡片 5 -->
+    <div class="card">
+      <img
+        class="card__image"
+        src="https://picsum.photos/seed/c3/600/360"
+        alt="示例封面图"
+      />
+      <div class="card__body">
+        <h3 class="card__title">Gap 间距控制</h3>
+        <p class="card__desc">
+          使用 <code>gap</code> 属性统一设置行列间距，比 margin 方案更简洁、
+          不会产生多余的外边距。
+        </p>
+        <button class="card__btn">阅读文档</button>
+      </div>
+    </div>
+
+    <!-- 卡片 6 -->
+    <div class="card">
+      <div class="card__body">
+        <h3 class="card__title">Flexbox 配合</h3>
+        <p class="card__desc">
+          卡片内部使用 <code>flex-direction: column</code> 让描述区自动撑满，
+          按钮始终贴在卡片底部，保证视觉一致。
+        </p>
+        <button class="card__btn">试试看</button>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

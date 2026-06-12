@@ -1,0 +1,89 @@
+/* =============================================
+   Card Grid - 响应式网格卡片布局
+   ============================================= */
+
+/* --- 网格容器 --- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 24px;
+}
+
+/* --- 单张卡片 --- */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* --- 卡片封面图（可选） --- */
+.card__image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* --- 卡片内容区 --- */
+.card__body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- 标题 --- */
+.card__title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin: 0 0 8px;
+}
+
+/* --- 描述文本 --- */
+.card__desc {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.6;
+  margin: 0 0 16px;
+  flex: 1; /* 让描述区撑满剩余空间，按钮始终贴底 */
+}
+
+/* --- 按钮 --- */
+.card__btn {
+  display: inline-block;
+  padding: 8px 20px;
+  font-size: 0.85rem;
+  color: #fff;
+  background: #4361ee;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.2s ease;
+}
+
+.card__btn:hover {
+  background: #3a56d4;
+}
+
+/* --- 页面基础样式（仅用于 demo） --- */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #f4f5f7;
+}
+
+h1 {
+  text-align: center;
+  padding: 32px 16px 0;
+  color: #1a1a2e;
+}
