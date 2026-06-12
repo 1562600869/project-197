@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>.card-grid 响应式网格演示</title>
+  <link rel="stylesheet" href="card-grid.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #f9fafb;
+      color: #111827;
+    }
+    .page-header {
+      padding: 1.5rem;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .page-header h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.5rem;
+    }
+    .page-header p {
+      margin: 0;
+      color: #6b7280;
+      font-size: 0.9375rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <h1>.card-grid 响应式网格演示</h1>
+    <p>缩放浏览器窗口，列数会随容器宽度自动增减（无需媒体查询）。</p>
+  </header>
+
+  <!-- 网格容器：每张卡片最小 280px，剩余空间均分 -->
+  <main class="card-grid">
+    <!-- 单张卡片的标准 HTML 结构 -->
+    <article class="card">
+      <h3 class="card__title">自动填充列</h3>
+      <p class="card__description">
+        auto-fill 会在容器中尽可能多地放入满足最小宽度的列。
+      </p>
+      <button class="card__button" type="button">了解更多</button>
+    </article>
+
+    <article class="card">
+      <h3 class="card__title">弹性宽度</h3>
+      <p class="card__description">
+        minmax(280px, 1fr) 保证每列至少 280px，多余空间按 1fr 均分。
+      </p>
+      <button class="card__button" type="button">了解更多</button>
+    </article>
+
+    <article class="card">
+      <h3 class="card__title">等高对齐</h3>
+      <p class="card__description">
+        卡片使用 flex 纵向布局，描述区自动撑开，让所有按钮底部对齐。
+      </p>
+      <button class="card__button" type="button">了解更多</button>
+    </article>
+
+    <article class="card">
+      <h3 class="card__title">无需媒体查询</h3>
+      <p class="card__description">
+        仅靠 grid 的内在响应能力即可完成断点式重排，代码更简洁。
+      </p>
+      <button class="card__button" type="button">了解更多</button>
+    </article>
+
+    <article class="card">
+      <h3 class="card__title">间距统一</h3>
+      <p class="card__description">
+        gap 同时控制行与列的间隙，避免外边距塌陷带来的对齐问题。
+      </p>
+      <button class="card__button" type="button">了解更多</button>
+    </article>
+
+    <article class="card">
+      <h3 class="card__title">易于扩展</h3>
+      <p class="card__description">
+        直接往容器里增删 .card 即可，布局会自动重新计算。
+      </p>
+      <button class="card__button" type="button">了解更多</button>
+    </article>
+  </main>
+</body>
+</html>
